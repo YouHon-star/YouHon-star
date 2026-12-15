@@ -35,9 +35,3 @@
 | Data & Media | SQLite / PostgreSQL · Pillow · ffmpeg |
 | Engineering | Git · GitHub Actions · Logging & process supervision |
 
-## Contact
-
-- **Email**：`yohon2348@gmail.com`
-- **Website**：[yohon.top](https://yohon.top)
-
----
